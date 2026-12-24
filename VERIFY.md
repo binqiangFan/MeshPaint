@@ -14,7 +14,3 @@ openssl dgst -sha256 -verify MeshPaint-release.pem -signature MeshPaint-1.6.2-Ma
 
 - ZIP 的 SHA-256 为 b8897fa1ce1f5e5d0daf7f35040e152b8cd093079190f462e3ec35bb8f545db6
 - 公钥指纹（SHA-256，DER SubjectPublicKeyInfo）为 210F335821583EF16A2E1C7AD091600687D305ED86BB5E09E7C4E5A3202156B4
-
-## 版本 1.6.1
-
-从 [1.6.1 发行页](https://github.com/binqiangFan/MeshPaint/releases/tag/v1.6.1) 下载对应 ZIP 和签名。公钥相同，按上面命令将两个文件名中的 1.6.2 都改为 1.6.1 即可。
